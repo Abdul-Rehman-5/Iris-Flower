@@ -120,7 +120,7 @@ Streamlit
 
 🚀 Installation
 Clone Repository
-git clone https://github.com/your-username/iris-flower-classification.gitcd iris-flower-classification
+git clone https://github.com/Abdul-Rehman-5/iris-flower-classification.gitcd iris-flower-classification
 
 📦 Install Dependencies
 pip install -r requirements.txt
